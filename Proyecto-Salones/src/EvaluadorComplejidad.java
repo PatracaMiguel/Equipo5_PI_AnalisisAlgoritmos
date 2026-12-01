@@ -1,21 +1,20 @@
 public class EvaluadorComplejidad {
 
     public static void ejecutarPruebas() {
-        int[] tamanos = {1000, 10000, 50000};
-        String[] nombresCasos = {"Aleatorio", "Ordenado", "Inverso"};
+        int[] tamanos = { 1000, 10000, 50000 };
+        String[] nombresCasos = { "Aleatorio", "Ordenado", "Inverso" };
         String[] nombresAlgoritmos = {
-            "Bubble Sort",
-            "Selection Sort",
-            "Insertion Sort",
-            "Merge Sort",
-            "Quick Sort",
-            "Heap Sort"
+                "Bubble Sort",
+                "Selection Sort",
+                "Insertion Sort",
+                "Merge Sort",
+                "Quick Sort",
+                "Heap Sort"
         };
 
         System.out.println("\nModulo 3: Experimento de Complejidad");
         System.out.printf("%-7s | %-10s | %-16s | %14s | %14s | %14s%n",
                 "Tamano", "Caso", "Algoritmo", "Tiempo (ms)", "Comparaciones", "Intercambios");
-        System.out.println("--------------------------------------------------------------------------------------------------");
 
         for (int n : tamanos) {
             for (int c = 1; c <= 3; c++) {
@@ -35,12 +34,24 @@ public class EvaluadorComplejidad {
                     Metricas m = null;
 
                     switch (a) {
-                        case 0: m = AlgoritmosOrdenamiento.bubbleSort(copia); break;
-                        case 1: m = AlgoritmosOrdenamiento.selectionSort(copia); break;
-                        case 2: m = AlgoritmosOrdenamiento.insertionSort(copia); break;
-                        case 3: m = AlgoritmosOrdenamiento.mergeSort(copia); break;
-                        case 4: m = AlgoritmosOrdenamiento.quickSort(copia); break;
-                        case 5: m = AlgoritmosOrdenamiento.heapSort(copia); break;
+                        case 0:
+                            m = AlgoritmosOrdenamiento.bubbleSort(copia);
+                            break;
+                        case 1:
+                            m = AlgoritmosOrdenamiento.selectionSort(copia);
+                            break;
+                        case 2:
+                            m = AlgoritmosOrdenamiento.insertionSort(copia);
+                            break;
+                        case 3:
+                            m = AlgoritmosOrdenamiento.mergeSort(copia);
+                            break;
+                        case 4:
+                            m = AlgoritmosOrdenamiento.quickSort(copia);
+                            break;
+                        case 5:
+                            m = AlgoritmosOrdenamiento.heapSort(copia);
+                            break;
                     }
 
                     if (m.desbordado) {
@@ -51,11 +62,10 @@ public class EvaluadorComplejidad {
                                 n, casoNombre, nombresAlgoritmos[a], m.tiempoMs, m.comparaciones, m.intercambios);
                     }
                 }
-                System.out.println("--------------------------------------------------------------------------------------------------");
             }
         }
 
-        System.out.println("\n* Nota sobre Quick Sort (StackOverflowError):");
+        System.out.println("\nNota sobre Quick Sort (StackOverflowError):");
         System.out.println("  Con particion de Lomuto y ultimo pivote, los casos ordenado e inverso");
         System.out.println("  generan la maxima profundidad de recursion O(n), desbordando la pila de llamadas.");
     }
