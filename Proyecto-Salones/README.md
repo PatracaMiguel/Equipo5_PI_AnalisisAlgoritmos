@@ -117,10 +117,10 @@ docs/Equipo5_PI_AnalisisAlgoritmos.pdf
 
 ## Equipo
 
-- Miguel Angel Patraca Lagunes
-- Nicole Paris Barradas Antonio
-- Diana Elisa Santos Cobaxin
-- Rogelio Rojas Santos
-- Salvador Martinez Jimenez
+- Miguel Angel Patraca Lagunes / S23017349
+- Nicole Paris Barradas Antonio / S23017371
+- Diana Elisa Santos Cobaxin / S23017370
+- Rogelio Rojas Santos / S23017358
+- Salvador Martinez Jimenez / S23017376
 
 Docente: Angel Yram Gonzalez Bartolo
